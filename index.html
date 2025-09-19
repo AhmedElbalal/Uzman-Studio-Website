@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Uzman  Studio — Design. Build. Launch.</title>
+  <meta name="description" content="A tiny, fast, beautiful landing page showcasing a creative studio. Pure HTML/CSS/JS, accessible, and production-ready." />
+  <meta property="og:title" content="Nebula Studio — Design. Build. Launch." />
+  <meta property="og:description" content="A tiny, fast, beautiful landing page showcasing a creative studio." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><text y=%2212%22>✨</text></svg>">
+  <link rel="preload" href="styles.css" as="style" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.remove('no-js');</script>
+</head>
+<body>
+  
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-00000000000000000000000000000hidden="true">✦</span>
+        <span class="brand-text">Uzman Studio</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+        <ul id="navMenu" class="nav-list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1 class="headline">Design. Build. <span class="gradient">Launch.</span></h1>
+        <p class="subhead">We craft fast, accessible experiences that convert.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#pricing">Get Started</a>
+          <a class="btn btn-ghost" href="#work">See Our Work</a>
+        </div>
+        <div class="trust">
+          <span class="muted">Trusted by teams at</span>
+          <div class="marquee" aria-label="Client logos">
+            <span>Acme</span><span>Globex</span><span>Umbrella</span><span>Initech</span><span>Stark</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-art">
+        
+        <svg class="orb" viewBox="0 0 200 200" role="img" aria-label="Animated gradient orb">
+          <defs>
+            <radialGradient id="g" cx="50%" cy="50%">
+              <stop offset="0%" stop-color="#7c3aed"/>
+              <stop offset="100%" stop-color="#06b6d4"/>
+            </radialGradient>
+          </defs>
+          <circle cx="100" cy="100" r="90" fill="url(#g)"></circle>
+        </svg>
+        <img class="hero-img" src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1200&auto=format&fit=crop" alt="Team collaborating at a desk" loading="lazy" width="1200" height="800" />
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">Why teams choose us</h2>
+        <div class="grid cards">
+          <article class="card sr">
+            <h3>Performance First</h3>
+            <p>Sub-100ms interactions, Lighthouse 95+ scores, and Core Web Vitals green.</p>
+          </article>
+          <article class="card sr">
+            <h3>Accessibility</h3>
+            <p>WCAG 2.1 AA by default. Keyboard-friendly, screen reader tested.</p>
+          </article>
+          <article class="card sr">
+            <h3>Conversion-centric</h3>
+            <p>Clean hierarchy, persuasive copy, and tested patterns that convert.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="work" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Selected work</h2>
+        <div class="masonry">
+        
+          <figure class="tile sr"><img src="https://picsum.photos/seed/1/600/400" alt="Project 1" loading="lazy"><figcaption>Project Alpha</figcaption></figure>
+          <figure class="tile sr tall"><img src="https://picsum.photos/seed/2/600/800" alt="Project 2" loading="lazy"><figcaption>Project Beta</figcaption></figure>
+          <figure class="tile sr"><img src="https://picsum.photos/seed/3/600/400" alt="Project 3" loading="lazy"><figcaption>Project Gamma</figcaption></figure>
+          <figure class="tile sr wide"><img src="https://picsum.photos/seed/4/1000/400" alt="Project 4" loading="lazy"><figcaption>Project Delta</figcaption></figure>
+          <figure class="tile sr"><img src="https://picsum.photos/seed/5/600/400" alt="Project 5" loading="lazy"><figcaption>Project Epsilon</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2 class="section-title">Transparent pricing</h2>
+        <div class="grid pricing">
+          <article class="price-card sr">
+            <h3>Starter</h3>
+            <p class="price"><span>$</span>499</p>
+            <ul>
+              <li>1 page landing</li>
+              <li>Basic SEO & a11y</li>
+              <li>2 revisions</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Choose Starter</a>
+          </article>
+          <article class="price-card featured sr" aria-label="Most popular">
+            <div class="badge">Popular</div>
+            <h3>Growth</h3>
+            <p class="price"><span>$</span>1499</p>
+            <ul>
+              <li>Multi-section site</li>
+              <li>SEO schema & analytics</li>
+              <li>4 revisions</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Choose Growth</a>
+          </article>
+          <article class="price-card sr">
+            <h3>Pro</h3>
+            <p class="price"><span>$</span>2999</p>
+            <ul>
+              <li>Custom components</li>
+              <li>Performance budget</li>
+              <li>8 revisions</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Choose Pro</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="faq" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Frequently asked</h2>
+        <div class="faq">
+          <details class="sr">
+            <summary>How fast can you deliver?</summary>
+            <div>Most landings ship in 3–7 days depending on scope.</div>
+          </details>
+          <details class="sr">
+            <summary>Do you handle SEO?</summary>
+            <div>Yep: metadata, Open Graph, schema, and page speed best practices.</div>
+          </details>
+          <details class="sr">
+            <summary>Do you work with startups?</summary>
+            <div>All the time! We love working with early teams and growth orgs.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Let’s talk</h2>
+        <form id="contactForm" class="form" novalidate>
+          <div class="grid two">
+            <label> Name
+              <input type="text" name="name" required placeholder="Jane Doe" />
+            </label>
+            <label> Email
+              <input type="email" name="email" required placeholder="jane@company.com" />
+            </label>
+          </div>
+          <label> Project budget
+            <select name="budget" required>
+              <option value="">Choose...</option>
+              <option value="under-1k">Under $1k</option>
+              <option value="1-5k">$1k – $5k</option>
+              <option value="5k-plus">$5k+</option>
+            </select>
+          </label>
+          <label> Message
+            <textarea name="message" rows="5" required placeholder="Tell us a bit about your project..."></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p id="formMsg" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Uzman Studio. Built with semantic HTML, modern CSS & tiny JS.</p>
+      <a href="#" class="back-to-top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
